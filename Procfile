@@ -1,1 +1,1 @@
-web: playwright install chromium && python main.py
+worker: bash start.sh
